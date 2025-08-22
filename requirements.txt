@@ -1,0 +1,8 @@
+# backend/requirements.txt
+fastapi
+uvicorn[standard]
+python-multipart
+google-cloud-vision
+pytesseract
+pillow
+spacy
